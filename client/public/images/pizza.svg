@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Pizza illustration">
+  <rect width="600" height="400" fill="#fee2e2"/>
+  <circle cx="300" cy="200" r="130" fill="#f59e0b"/>
+  <circle cx="300" cy="200" r="110" fill="#fde68a"/>
+  <circle cx="250" cy="170" r="14" fill="#dc2626"/>
+  <circle cx="340" cy="150" r="14" fill="#dc2626"/>
+  <circle cx="320" cy="230" r="14" fill="#dc2626"/>
+  <circle cx="270" cy="240" r="14" fill="#dc2626"/>
+  <text x="300" y="360" text-anchor="middle" font-size="36" fill="#7f1d1d" font-family="Arial, sans-serif">Pizza</text>
+</svg>
